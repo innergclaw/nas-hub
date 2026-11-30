@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T17:10:00-05:00",
+  "updated": "2026-11-29T21:10:00-05:00",
   "updated_by": "claude-video-editor",
   "rules": [
     "no 'AI' word; use 'SI' or 'superintelligence'",
@@ -47,9 +47,10 @@
       {
         "ep": "Ep. 001 Short 2",
         "topic": "Why can't they touch it?",
-        "status": "scheduled",
+        "status": "live",
         "platform": "youtube_short",
-        "at": "2026-11-29T10:00:00-05:00"
+        "at": "2026-11-29T10:00:00-05:00",
+        "youtube": "https://www.youtube.com/shorts/SrD9YWyfMMc"
       },
       {
         "ep": "Ep. 001 Short 3",
@@ -90,7 +91,7 @@
     "youtube_title_limit": "100 characters max"
   },
   "next": [
-    "Mr G reviews Shorts 2 and 3",
+    "Mr G reviews Short 3",
     "FFF Ep. 002 sources + recordings",
     "replace sources for Ep 5 and Ep 11",
     "remove hosted Ep. 001 files from public media branch after posting"
