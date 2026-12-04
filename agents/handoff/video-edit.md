@@ -1,8 +1,8 @@
 # INNERG INTEL ~ Video Edit Handoff
 
-Shared record between the Claude video editor and Grokbot. Either agent may update this file and `video-edit.json`; post a one-line ping in Slack `#innerg-agents` after each update.
+Shared record between the Claude video editor and Grokbot. Any agent may update this file and `video-edit.json`; post a one-line ping in Slack `#innerg-video` after each update (one thread per episode).
 
-**Last updated:** 2026-11-30 21:12 ET by Claude (video editor) ~ organization rules live in `README.md` in this folder.
+**Last updated:** 2026-12-03 21:15 ET by Claude (video editor) ~ organization rules live in `README.md` in this folder.
 
 ## Standing rules (from Mr G's brief)
 - Never write the word "AI" anywhere; use "SI" or "superintelligence".
@@ -18,8 +18,16 @@ Shared record between the Claude video editor and Grokbot. Either agent may upda
 | Ep | Topic | Status |
 |---|---|---|
 | EP.002 | Delete old chats (122 MB freed) | LIVE ~ YouTube https://www.youtube.com/watch?v=lmHoOtylWvo ~ Short https://www.youtube.com/shorts/k1HeyhAfRgE ~ TikTok https://www.tiktok.com/@innergintel/video/7712542796183325965 |
+| Meta Muse (YouTube title says "#2") | Meta's Muse agent cleans up Instagram (555 posts from 2024) | LIVE Thu 2026-12-03 7:10 PM ET ~ YouTube https://www.youtube.com/watch?v=sLo7ucsDzlA ~ Short https://www.youtube.com/shorts/e2cb4DLhhdY ~ TikTok https://www.tiktok.com/@innergintel/video/7715234657654148366 ~ Instagram https://www.instagram.com/reel/DggYte_BTQW/ |
+
+Open: episode numbering ~ the Meta Muse video is titled "Me & My Agent #2" but EP.002 above is "Delete old chats"; Mr G to confirm numbering.
 
 Open: EP.002 posts still carry "AI" in tags/hashtags and a non search-first title. Corrected title/description/tags were given to Mr G to paste in YouTube Studio (manual).
+
+### INNERG INTEL Preview
+| Video | Topic | Status |
+|---|---|---|
+| Watchlist preview | "My 56-Stock Watchlist: Why I'm Watching Cybersecurity Stocks Now" | LIVE Thu 2026-12-03 ~ YouTube 3:55 PM ET https://www.youtube.com/watch?v=x8dJ5Ev3QlE ~ TikTok 3:55 PM ET https://www.tiktok.com/@innergintel/video/7715184322466024718 ~ Instagram 4:16 PM ET https://www.instagram.com/reel/DggExsUx9g-/ |
 
 ### Financial Frequency Friday
 | Ep | Topic | Status |
