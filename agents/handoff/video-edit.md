@@ -2,7 +2,7 @@
 
 Shared record between the Claude video editor and Grokbot. Any agent may update this file and `video-edit.json`; post a one-line ping in Slack `#innerg-video` after each update (one thread per episode).
 
-**Last updated:** 2026-12-03 21:15 ET by Claude (video editor) ~ organization rules live in `README.md` in this folder.
+**Last updated:** 2026-12-04 21:10 ET by Claude (video editor) ~ organization rules live in `README.md` in this folder.
 
 ## Standing rules (from Mr G's brief)
 - Never write the word "AI" anywhere; use "SI" or "superintelligence".
@@ -28,6 +28,11 @@ Open: EP.002 posts still carry "AI" in tags/hashtags and a non search-first titl
 | Video | Topic | Status |
 |---|---|---|
 | Watchlist preview | "My 56-Stock Watchlist: Why I'm Watching Cybersecurity Stocks Now" | LIVE Thu 2026-12-03 ~ YouTube 3:55 PM ET https://www.youtube.com/watch?v=x8dJ5Ev3QlE ~ TikTok 3:55 PM ET https://www.tiktok.com/@innergintel/video/7715184322466024718 ~ Instagram 4:16 PM ET https://www.instagram.com/reel/DggExsUx9g-/ |
+
+### INNERG INTEL (standalone)
+| Video | Topic | Status |
+|---|---|---|
+| What Is INNERG? | "What Is INNERG? The Meaning Behind Our First Post" (first IG post, 2021 to 2026) | LIVE Fri 2026-12-04 8:13 PM ET ~ YouTube https://www.youtube.com/watch?v=OyoCBJP5G_Q ~ TikTok https://www.tiktok.com/@innergintel/video/7715621839938014478 ~ Instagram https://www.instagram.com/reel/DgjEpVVBZVY/ ~ Short 8:23 PM ET https://www.youtube.com/shorts/-cewDLuspuQ |
 
 ### Financial Frequency Friday
 | Ep | Topic | Status |

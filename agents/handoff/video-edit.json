@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T21:15:00-05:00",
+  "updated": "2026-12-04T21:10:00-05:00",
   "updated_by": "claude-video-editor",
   "rules": [
     "no 'AI' word; use 'SI' or 'superintelligence'",
@@ -82,6 +82,19 @@
         "tiktok": "https://www.tiktok.com/@innergintel/video/7715184322466024718",
         "instagram": "https://www.instagram.com/reel/DggExsUx9g-/",
         "instagram_published_at": "2026-12-03T16:16:00-05:00"
+      }
+    ],
+    "innerg_intel_standalone": [
+      {
+        "video": "What Is INNERG?",
+        "topic": "What Is INNERG? The Meaning Behind Our First Post",
+        "status": "live",
+        "published_at": "2026-12-04T20:13:00-05:00",
+        "youtube": "https://www.youtube.com/watch?v=OyoCBJP5G_Q",
+        "tiktok": "https://www.tiktok.com/@innergintel/video/7715621839938014478",
+        "instagram": "https://www.instagram.com/reel/DgjEpVVBZVY/",
+        "short": "https://www.youtube.com/shorts/-cewDLuspuQ",
+        "short_published_at": "2026-12-04T20:23:00-05:00"
       }
     ]
   },
