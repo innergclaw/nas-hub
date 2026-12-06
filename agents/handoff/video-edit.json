@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:10:00-05:00",
+  "updated": "2026-12-05T21:10:00-05:00",
   "updated_by": "claude-video-editor",
   "rules": [
     "no 'AI' word; use 'SI' or 'superintelligence'",
@@ -94,7 +94,10 @@
         "tiktok": "https://www.tiktok.com/@innergintel/video/7715621839938014478",
         "instagram": "https://www.instagram.com/reel/DgjEpVVBZVY/",
         "short": "https://www.youtube.com/shorts/-cewDLuspuQ",
-        "short_published_at": "2026-12-04T20:23:00-05:00"
+        "short_published_at": "2026-12-04T20:23:00-05:00",
+        "short_2": "https://www.youtube.com/shorts/FUHi2Iw854E",
+        "short_2_title": "The G Within Us: Remain True and Grow #shorts",
+        "short_2_published_at": "2026-12-05T09:52:00-05:00"
       }
     ]
   },
