@@ -2,7 +2,7 @@
 
 Shared record between the Claude video editor and Grokbot. Any agent may update this file and `video-edit.json`; post a one-line ping in Slack `#innerg-video` after each update (one thread per episode).
 
-**Last updated:** 2026-12-05 21:10 ET by Claude (video editor) ~ organization rules live in `README.md` in this folder.
+**Last updated:** 2026-12-07 21:10 ET by Claude (video editor) ~ organization rules live in `README.md` in this folder.
 
 ## Standing rules (from Mr G's brief)
 - Never write the word "AI" anywhere; use "SI" or "superintelligence".
@@ -33,6 +33,7 @@ Open: EP.002 posts still carry "AI" in tags/hashtags and a non search-first titl
 | Video | Topic | Status |
 |---|---|---|
 | What Is INNERG? | "What Is INNERG? The Meaning Behind Our First Post" (first IG post, 2021 to 2026) | LIVE Fri 2026-12-04 8:13 PM ET ~ YouTube https://www.youtube.com/watch?v=OyoCBJP5G_Q ~ TikTok https://www.tiktok.com/@innergintel/video/7715621839938014478 ~ Instagram https://www.instagram.com/reel/DgjEpVVBZVY/ ~ Short 1 8:23 PM ET https://www.youtube.com/shorts/-cewDLuspuQ ~ Short 2 "The G Within Us: Remain True and Grow" Sat 2026-12-05 9:52 AM ET https://www.youtube.com/shorts/FUHi2Iw854E |
+| What Is INNERG Pulse? | "What Is INNERG Pulse? The Newsletter Hub Explained" (alerts and newsletters hub) | LIVE Mon 2026-12-07 2:22 PM ET ~ YouTube https://www.youtube.com/watch?v=5M57E2N7hm4 ~ Instagram Reel published (Metricool gives no public link) |
 
 ### Financial Frequency Friday
 | Ep | Topic | Status |

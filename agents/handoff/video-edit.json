@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T21:10:00-05:00",
+  "updated": "2026-12-07T21:10:00-05:00",
   "updated_by": "claude-video-editor",
   "rules": [
     "no 'AI' word; use 'SI' or 'superintelligence'",
@@ -98,6 +98,14 @@
         "short_2": "https://www.youtube.com/shorts/FUHi2Iw854E",
         "short_2_title": "The G Within Us: Remain True and Grow #shorts",
         "short_2_published_at": "2026-12-05T09:52:00-05:00"
+      },
+      {
+        "video": "What Is INNERG Pulse?",
+        "topic": "What Is INNERG Pulse? The Newsletter Hub Explained",
+        "status": "live",
+        "published_at": "2026-12-07T14:22:00-05:00",
+        "youtube": "https://www.youtube.com/watch?v=5M57E2N7hm4",
+        "instagram": "published (no public link in Metricool)"
       }
     ]
   },
