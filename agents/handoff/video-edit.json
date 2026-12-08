@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:10:00-05:00",
+  "updated": "2026-12-08T08:10:00-05:00",
   "updated_by": "claude-video-editor",
   "rules": [
     "no 'AI' word; use 'SI' or 'superintelligence'",
@@ -106,6 +106,15 @@
         "published_at": "2026-12-07T14:22:00-05:00",
         "youtube": "https://www.youtube.com/watch?v=5M57E2N7hm4",
         "instagram": "published (no public link in Metricool)"
+      },
+      {
+        "video": "X following cleanup Short",
+        "topic": "Why Am I Following Folks Who Haven't Posted Since 2022?",
+        "status": "live",
+        "published_at": "2026-12-08T00:12:00-05:00",
+        "short": "https://www.youtube.com/shorts/Uujyxi26RdU",
+        "tiktok": "https://www.tiktok.com/@innergintel/video/7716796528773418254",
+        "note": "scheduled in Metricool by Mr G's account; not edited by Claude"
       }
     ]
   },
