@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T21:10:00-05:00",
+  "updated": "2026-12-11T08:10:00-05:00",
   "updated_by": "claude-video-editor",
   "rules": [
     "no 'AI' word; use 'SI' or 'superintelligence'",
@@ -16,10 +16,8 @@
       {
         "ep": "EP.002",
         "topic": "Delete old chats",
-        "status": "live",
-        "youtube": "https://www.youtube.com/watch?v=lmHoOtylWvo",
-        "short": "https://www.youtube.com/shorts/k1HeyhAfRgE",
-        "tiktok": "https://www.tiktok.com/@innergintel/video/7712542796183325965",
+        "status": "archived",
+        "archive": "archive/2026-11.md",
         "open": "tags/hashtags contain 'AI'; corrected metadata given to Mr G for manual paste"
       },
       {
