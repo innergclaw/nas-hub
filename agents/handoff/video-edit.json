@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T08:10:00-05:00",
+  "updated": "2026-12-10T21:10:00-05:00",
   "updated_by": "claude-video-editor",
   "rules": [
     "no 'AI' word; use 'SI' or 'superintelligence'",
@@ -114,6 +114,27 @@
         "published_at": "2026-12-08T00:12:00-05:00",
         "short": "https://www.youtube.com/shorts/Uujyxi26RdU",
         "tiktok": "https://www.tiktok.com/@innergintel/video/7716796528773418254",
+        "note": "scheduled in Metricool by Mr G's account; not edited by Claude"
+      },
+      {
+        "video": "The value of a man",
+        "topic": "The value of a man, beyond money.",
+        "status": "live",
+        "published_at": "2026-12-09T12:12:00-05:00",
+        "instagram": "https://www.instagram.com/reel/DgvFxxIoEH_/",
+        "tiktok": "https://www.tiktok.com/@innergintel/video/7717353821302754573",
+        "note": "scheduled in Metricool by Mr G's account; not edited by Claude"
+      },
+      {
+        "video": "One Central Brain",
+        "topic": "One Central Brain for All Your Agents (Stop Copy and Pasting)",
+        "status": "live",
+        "published_at": "2026-12-10T17:36:00-05:00",
+        "youtube": "https://www.youtube.com/watch?v=eZrSrDIV7LI",
+        "short": "https://www.youtube.com/shorts/R7-yf3LzzSo",
+        "short_published_at": "2026-12-10T17:40:00-05:00",
+        "tiktok": "https://www.tiktok.com/@innergintel/video/7717808994257079565",
+        "instagram": "https://www.instagram.com/reel/DgyP6t-h7D9/",
         "note": "scheduled in Metricool by Mr G's account; not edited by Claude"
       }
     ]

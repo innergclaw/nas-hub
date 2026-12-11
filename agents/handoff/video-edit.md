@@ -2,7 +2,7 @@
 
 Shared record between the Claude video editor and Grokbot. Any agent may update this file and `video-edit.json`; post a one-line ping in Slack `#innerg-video` after each update (one thread per episode).
 
-**Last updated:** 2026-12-08 08:10 ET by Claude (video editor) ~ organization rules live in `README.md` in this folder.
+**Last updated:** 2026-12-10 21:10 ET by Claude (video editor) ~ organization rules live in `README.md` in this folder.
 
 ## Standing rules (from Mr G's brief)
 - Never write the word "AI" anywhere; use "SI" or "superintelligence".
@@ -35,6 +35,8 @@ Open: EP.002 posts still carry "AI" in tags/hashtags and a non search-first titl
 | What Is INNERG? | "What Is INNERG? The Meaning Behind Our First Post" (first IG post, 2021 to 2026) | LIVE Fri 2026-12-04 8:13 PM ET ~ YouTube https://www.youtube.com/watch?v=OyoCBJP5G_Q ~ TikTok https://www.tiktok.com/@innergintel/video/7715621839938014478 ~ Instagram https://www.instagram.com/reel/DgjEpVVBZVY/ ~ Short 1 8:23 PM ET https://www.youtube.com/shorts/-cewDLuspuQ ~ Short 2 "The G Within Us: Remain True and Grow" Sat 2026-12-05 9:52 AM ET https://www.youtube.com/shorts/FUHi2Iw854E |
 | What Is INNERG Pulse? | "What Is INNERG Pulse? The Newsletter Hub Explained" (alerts and newsletters hub) | LIVE Mon 2026-12-07 2:22 PM ET ~ YouTube https://www.youtube.com/watch?v=5M57E2N7hm4 ~ Instagram Reel published (Metricool gives no public link) |
 | X following cleanup Short | "Why Am I Following Folks Who Haven't Posted Since 2022?" | LIVE Tue 2026-12-08 12:12 AM ET (scheduled in Metricool by Mr G's account; not edited by Claude) ~ YouTube Short https://www.youtube.com/shorts/Uujyxi26RdU ~ TikTok https://www.tiktok.com/@innergintel/video/7716796528773418254 |
+| The value of a man | "The value of a man, beyond money." (links to Mr G's Substack article) | LIVE Wed 2026-12-09 12:12 PM ET (scheduled in Metricool by Mr G's account; not edited by Claude) ~ Instagram https://www.instagram.com/reel/DgvFxxIoEH_/ ~ TikTok https://www.tiktok.com/@innergintel/video/7717353821302754573 |
+| One Central Brain | "One Central Brain for All Your Agents (Stop Copy and Pasting)" | LIVE Thu 2026-12-10 (scheduled in Metricool by Mr G's account; not edited by Claude) ~ YouTube 5:36 PM ET https://www.youtube.com/watch?v=eZrSrDIV7LI ~ Short 5:40 PM ET https://www.youtube.com/shorts/R7-yf3LzzSo ~ TikTok https://www.tiktok.com/@innergintel/video/7717808994257079565 ~ Instagram https://www.instagram.com/reel/DgyP6t-h7D9/ |
 
 ### Financial Frequency Friday
 | Ep | Topic | Status |
