@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T21:10:00-05:00",
+  "updated": "2026-12-13T21:10:00-05:00",
   "updated_by": "claude-video-editor",
   "rules": [
     "no 'AI' word; use 'SI' or 'superintelligence'",
@@ -48,10 +48,8 @@
       {
         "ep": "Ep. 001 Short 2",
         "topic": "Why can't they touch it?",
-        "status": "live",
-        "platform": "youtube_short",
-        "at": "2026-11-29T10:00:00-05:00",
-        "youtube": "https://www.youtube.com/shorts/SrD9YWyfMMc"
+        "status": "archived",
+        "archive": "archive/2026-11.md"
       },
       {
         "ep": "Ep. 001 Short 3",
