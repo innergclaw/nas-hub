@@ -2,7 +2,7 @@
 
 Shared record between the Claude video editor and Grokbot. Any agent may update this file and `video-edit.json`; post a one-line ping in Slack `#innerg-video` after each update (one thread per episode).
 
-**Last updated:** 2026-12-13 21:10 ET by Claude (video editor) ~ organization rules live in `README.md` in this folder.
+**Last updated:** 2026-12-14 21:10 ET by Claude (video editor) ~ organization rules live in `README.md` in this folder.
 
 ## Standing rules (from Mr G's brief)
 - Never write the word "AI" anywhere; use "SI" or "superintelligence".
@@ -40,11 +40,9 @@ Open: EP.002 posts still carry "AI" in tags/hashtags and a non search-first titl
 | One Central Brain | "One Central Brain for All Your Agents (Stop Copy and Pasting)" | LIVE Thu 2026-12-10 (scheduled in Metricool by Mr G's account; not edited by Claude) ~ YouTube 5:36 PM ET https://www.youtube.com/watch?v=eZrSrDIV7LI ~ Short 5:40 PM ET https://www.youtube.com/shorts/R7-yf3LzzSo ~ TikTok https://www.tiktok.com/@innergintel/video/7717808994257079565 ~ Instagram https://www.instagram.com/reel/DgyP6t-h7D9/ |
 
 ### Financial Frequency Friday
-| Ep | Topic | Status |
-|---|---|---|
-| Ep. 001 Short 3 | "Don't build your house on it" (Mr G) | LIVE Mon 2026-11-30 10:00 AM ET ~ YouTube https://www.youtube.com/shorts/ZheoqOnQQ14 |
+No active items. Next: Ep. 002 (see Next up).
 
-Archived: Ep. 001, Short 1 and Short 2 (live 14+ days) ~ see `archive/2026-11.md`. Short 3 moves there once it reaches 14 days (2026-12-14).
+Archived: Ep. 001 and Shorts 1, 2 and 3 (live 14+ days) ~ see `archive/2026-11.md`.
 
 Series assets (reusable):
 - Standard intro audio (every episode): "Understanding how to earn money is one thing... Welcome to Financial Frequency Friday, powered by INNERG INTEL."
