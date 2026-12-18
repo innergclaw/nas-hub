@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:15:00-05:00",
+  "updated": "2026-12-18T08:15:00-05:00",
   "updated_by": "claude-video-editor",
   "rules": [
     "no 'AI' word; use 'SI' or 'superintelligence'",
@@ -113,6 +113,19 @@
         "short_published_at": "2026-12-10T17:40:00-05:00",
         "tiktok": "https://www.tiktok.com/@innergintel/video/7717808994257079565",
         "instagram": "https://www.instagram.com/reel/DgyP6t-h7D9/",
+        "note": "scheduled in Metricool by Mr G's account; not edited by Claude"
+      },
+      {
+        "video": "Wrap Up 2026",
+        "topic": "WRAP UP 2026: Road to 1,000 Subscribers + What's Coming in 2027",
+        "status": "published (YouTube private)",
+        "instagram": "https://www.instagram.com/reel/DhFIalSCCo_/",
+        "instagram_published_at": "2026-12-18T01:40:00-05:00",
+        "youtube": "https://www.youtube.com/watch?v=_qUHPny1s0Y",
+        "published_at": "2026-12-18T04:38:00-05:00",
+        "youtube_privacy": "private",
+        "youtube_notify_subscribers": false,
+        "open": "YouTube upload is private; Mr G to confirm if it should be public",
         "note": "scheduled in Metricool by Mr G's account; not edited by Claude"
       }
     ]
