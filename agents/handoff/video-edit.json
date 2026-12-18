@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T21:10:00-05:00",
+  "updated": "2026-12-17T21:15:00-05:00",
   "updated_by": "claude-video-editor",
   "rules": [
     "no 'AI' word; use 'SI' or 'superintelligence'",
@@ -23,12 +23,8 @@
       {
         "ep": "Meta Muse (YouTube title: Me & My Agent #2)",
         "topic": "Meta Muse agent cleans up Instagram (555 posts from 2024)",
-        "status": "live",
-        "published_at": "2026-12-03T19:10:00-05:00",
-        "youtube": "https://www.youtube.com/watch?v=sLo7ucsDzlA",
-        "short": "https://www.youtube.com/shorts/e2cb4DLhhdY",
-        "tiktok": "https://www.tiktok.com/@innergintel/video/7715234657654148366",
-        "instagram": "https://www.instagram.com/reel/DggYte_BTQW/",
+        "status": "archived",
+        "archive": "archive/2026-12.md",
         "open": "numbering: titled #2 but EP.002 is Delete old chats; Mr G to confirm"
       }
     ],
@@ -62,12 +58,8 @@
       {
         "video": "Watchlist preview",
         "topic": "My 56-Stock Watchlist: Why I'm Watching Cybersecurity Stocks Now",
-        "status": "live",
-        "published_at": "2026-12-03T15:55:00-05:00",
-        "youtube": "https://www.youtube.com/watch?v=x8dJ5Ev3QlE",
-        "tiktok": "https://www.tiktok.com/@innergintel/video/7715184322466024718",
-        "instagram": "https://www.instagram.com/reel/DggExsUx9g-/",
-        "instagram_published_at": "2026-12-03T16:16:00-05:00"
+        "status": "archived",
+        "archive": "archive/2026-12.md"
       }
     ],
     "innerg_intel_standalone": [
