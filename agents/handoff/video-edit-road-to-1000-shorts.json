@@ -1,0 +1,67 @@
+{
+  "updated": "2026-12-20T08:20:00-05:00",
+  "updated_by": "claude-video-editor",
+  "series": "Road to 1,000 Shorts",
+  "note": "scheduled in Metricool by Mr G's account on 2026-12-19; not edited by Claude",
+  "items": [
+    {
+      "n": 1,
+      "title": "People Online Think They Know You #shorts",
+      "network": "youtube_short",
+      "scheduled_at": "2026-12-19T16:00:00-05:00",
+      "status": "live",
+      "published_at": "2026-12-19T16:00:00-05:00",
+      "short": "https://www.youtube.com/shorts/8kCV1EuymBU"
+    },
+    {
+      "n": 2,
+      "title": "Can I Get to Know More About You? #shorts",
+      "network": "youtube_short",
+      "scheduled_at": "2026-12-20T16:00:00-05:00",
+      "status": "scheduled"
+    },
+    {
+      "n": 3,
+      "title": "You're Not Really Owning What You Post Online #shorts",
+      "network": "youtube_short",
+      "scheduled_at": "2026-12-21T16:00:00-05:00",
+      "status": "scheduled"
+    },
+    {
+      "n": 4,
+      "title": "Sit in Your Wins Before You Run to the Next #shorts",
+      "network": "youtube_short",
+      "scheduled_at": "2026-12-22T16:00:00-05:00",
+      "status": "scheduled"
+    },
+    {
+      "n": 5,
+      "title": "Ending the Year With a Bang #shorts",
+      "network": "youtube_short",
+      "scheduled_at": "2026-12-23T16:00:00-05:00",
+      "status": "scheduled"
+    },
+    {
+      "n": 6,
+      "title": "The Life I Thought I Had vs the Life I Want #shorts",
+      "network": "youtube_short",
+      "scheduled_at": "2026-12-24T16:00:00-05:00",
+      "status": "scheduled"
+    },
+    {
+      "n": 7,
+      "title": "Stop Cheating Yourself, Treat Yourself to a Team #shorts",
+      "network": "youtube_short",
+      "scheduled_at": "2026-12-25T16:00:00-05:00",
+      "status": "scheduled"
+    },
+    {
+      "n": 8,
+      "title": "No Excuse. Get Up and Get Active #shorts",
+      "network": "youtube_short",
+      "scheduled_at": "2026-12-26T16:00:00-05:00",
+      "status": "scheduled"
+    }
+  ],
+  "slack": "#innerg-video"
+}

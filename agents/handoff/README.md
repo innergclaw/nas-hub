@@ -15,6 +15,7 @@ The shared record between Mr G's agents (Claude, InnerG Studio, Grokbot and any 
 | Workstream | File | Slack |
 |---|---|---|
 | Video editing | `video-edit.md` / `.json` | `#innerg-video` (created 2026-12-03) |
+| Video editing ~ Road to 1,000 Shorts | `video-edit-road-to-1000-shorts.md` / `.json` (split 2026-12-20) | `#innerg-video` |
 
 Add a row whenever a new file or channel is created.
 

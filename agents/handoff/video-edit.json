@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:15:00-05:00",
+  "updated": "2026-12-20T08:20:00-05:00",
   "updated_by": "claude-video-editor",
   "rules": [
     "no 'AI' word; use 'SI' or 'superintelligence'",
@@ -66,16 +66,8 @@
       {
         "video": "What Is INNERG?",
         "topic": "What Is INNERG? The Meaning Behind Our First Post",
-        "status": "live",
-        "published_at": "2026-12-04T20:13:00-05:00",
-        "youtube": "https://www.youtube.com/watch?v=OyoCBJP5G_Q",
-        "tiktok": "https://www.tiktok.com/@innergintel/video/7715621839938014478",
-        "instagram": "https://www.instagram.com/reel/DgjEpVVBZVY/",
-        "short": "https://www.youtube.com/shorts/-cewDLuspuQ",
-        "short_published_at": "2026-12-04T20:23:00-05:00",
-        "short_2": "https://www.youtube.com/shorts/FUHi2Iw854E",
-        "short_2_title": "The G Within Us: Remain True and Grow #shorts",
-        "short_2_published_at": "2026-12-05T09:52:00-05:00"
+        "status": "archived",
+        "archive": "archive/2026-12.md"
       },
       {
         "video": "What Is INNERG Pulse?",
@@ -128,7 +120,11 @@
         "open": "YouTube upload is private; Mr G to confirm if it should be public",
         "note": "scheduled in Metricool by Mr G's account; not edited by Claude"
       }
-    ]
+    ],
+    "road_to_1000_shorts": {
+      "file": "video-edit-road-to-1000-shorts.json",
+      "note": "split into its own file (more than 5 active items)"
+    }
   },
   "source_check": {
     "ok": [
