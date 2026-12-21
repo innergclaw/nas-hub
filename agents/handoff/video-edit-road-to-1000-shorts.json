@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T08:20:00-05:00",
+  "updated": "2026-12-20T21:10:00-05:00",
   "updated_by": "claude-video-editor",
   "series": "Road to 1,000 Shorts",
   "note": "scheduled in Metricool by Mr G's account on 2026-12-19; not edited by Claude",
@@ -18,7 +18,9 @@
       "title": "Can I Get to Know More About You? #shorts",
       "network": "youtube_short",
       "scheduled_at": "2026-12-20T16:00:00-05:00",
-      "status": "scheduled"
+      "status": "failed",
+      "error": "You have reached your Metricool account limit.",
+      "needs": "Mr G decision"
     },
     {
       "n": 3,

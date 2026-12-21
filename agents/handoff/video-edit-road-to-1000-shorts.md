@@ -2,13 +2,13 @@
 
 Daily YouTube Shorts, 4:00 PM ET, Fri 2026-12-19 to Sat 2026-12-26. Each caption ends "Subscribe to INNERG INTEL ~ Road to 1,000." Scheduled in Metricool by Mr G's account on 2026-12-19 3:19 AM ET; not edited by Claude. Split from `video-edit.md` (more than 5 active items). Ping updates in Slack `#innerg-video`, one thread for this series.
 
-**Last updated:** 2026-12-20 08:20 ET by Claude (video editor)
+**Last updated:** 2026-12-20 21:10 ET by Claude (video editor)
 
 | # | Date (4:00 PM ET) | YouTube title | Status |
 |---|---|---|---|
 | 1 | Fri 2026-12-19 | People Online Think They Know You #shorts | LIVE https://www.youtube.com/shorts/8kCV1EuymBU |
-| 2 | Sat 2026-12-20 | Can I Get to Know More About You? #shorts | Scheduled |
-| 3 | Sun 2026-12-21 | You're Not Really Owning What You Post Online #shorts | Scheduled |
+| 2 | Sat 2026-12-20 | Can I Get to Know More About You? #shorts | FAILED ~ Metricool error "You have reached your Metricool account limit." Not posted. Needs Mr G's decision (nothing rescheduled by Claude) |
+| 3 | Sun 2026-12-21 | You're Not Really Owning What You Post Online #shorts | Scheduled (Pending in Metricool as of 12/20 9:10 PM ET; may hit the same account limit) |
 | 4 | Mon 2026-12-22 | Sit in Your Wins Before You Run to the Next #shorts | Scheduled |
 | 5 | Tue 2026-12-23 | Ending the Year With a Bang #shorts | Scheduled |
 | 6 | Wed 2026-12-24 | The Life I Thought I Had vs the Life I Want #shorts | Scheduled |
