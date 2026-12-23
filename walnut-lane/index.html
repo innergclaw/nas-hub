@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Walnut Lane Christmas Week photos</title>
+<meta name="claude:search" content="A private family photo album for a Christmas week stay. Family members sign in with their name, email and a family code, upload photos from their phones, browse everyone's photos by day, and watch them as a slideshow at the end of the week. Cream background with red script lettering, candy cane borders, green and gold accents, like a holiday schedule flyer.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Satisfy&family=Lato:wght@400;700;900&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f1ea;--card:#fffaf5;--ink:#2b1d1a;--soft:#6e5a54;--red:#d7263d;--pink:#f4a3ae;--green:#1f8a3b;--dgreen:#155f29;--gold:#f2b21b;--line:#ead9cf}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Lato,system-ui,sans-serif;overflow-x:clip;
+ background-image:linear-gradient(#efe3da 1px,transparent 1px),linear-gradient(90deg,#efe3da 1px,transparent 1px);background-size:44px 44px;
+ padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+img{display:block;max-width:100%}
+[hidden]{display:none!important}
+
+header{position:relative;text-align:center;padding:26px 16px 8px;overflow:hidden}
+.deco{position:absolute;top:0;pointer-events:none}
+.deco.l{left:4px}.deco.r{right:4px;transform:scaleX(-1)}
+.kicker{font:800 clamp(20px,5vw,30px)/1 Montserrat,sans-serif;color:var(--green);text-shadow:2px 2px 0 var(--dgreen),0 0 0 #000;margin:22px 0 0;letter-spacing:.01em}
+h1{font:700 clamp(54px,15vw,108px)/1 "Dancing Script",cursive;color:#fff;margin:2px 0 4px;
+ -webkit-text-stroke:3px var(--red);paint-order:stroke fill;text-shadow:5px 5px 0 var(--pink)}
+.tag{font:800 clamp(12px,3.4vw,18px)/1.2 Montserrat,sans-serif;color:var(--gold);letter-spacing:.32em;margin:6px 0 0;text-shadow:1px 1px 0 #c98a00}
+
+main{max-width:1100px;margin:0 auto;padding:12px 16px 60px}
+.cane{position:relative;background:var(--card);border-radius:18px;padding:22px 20px;margin:18px 0;
+ border:7px solid transparent;
+ background:linear-gradient(var(--card),var(--card)) padding-box,repeating-linear-gradient(135deg,var(--red) 0 11px,#fff 11px 22px) border-box}
+.script{font:400 clamp(24px,6vw,34px)/1.15 Satisfy,cursive;color:var(--ink);margin:0 0 8px}
+.lead{color:var(--soft);margin:0 0 16px}
+label{display:block;font-weight:700;font-size:15px;margin:12px 0 6px}
+input[type=text],input[type=email],select,textarea{width:100%;min-height:48px;padding:11px 14px;font-size:16px;border:2px solid var(--line);border-radius:12px;background:#fff}
+input:focus,select:focus,textarea:focus{border-color:var(--green);outline:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:12px 22px;border:0;border-radius:999px;font:900 17px/1 Lato,sans-serif;background:var(--red);color:#fff;box-shadow:0 4px 0 #9b1528;transition:transform .1s}
+.btn:active{transform:translateY(2px);box-shadow:0 2px 0 #9b1528}
+.btn.green{background:var(--green);box-shadow:0 4px 0 var(--dgreen)}
+.btn.ghost{background:#fff;color:var(--ink);border:2px solid var(--line);box-shadow:none}
+.btn.wide{width:100%;margin-top:18px}
+.btn[disabled]{opacity:.6;pointer-events:none}
+.err{color:var(--red);font-weight:700;margin:10px 0 0;min-height:1.2em}
+.fine{font-size:14px;color:var(--soft);margin:12px 0 0}
+.note{font-size:13px;color:var(--soft);text-align:center;margin:0 0 6px}
+
+.join{max-width:520px;margin:18px auto}
+.hello{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.hello p{margin:0;font-size:17px}
+.hello b{color:var(--green)}
+.linkbtn{background:none;border:0;color:var(--soft);text-decoration:underline;padding:8px;font-size:14px}
+
+.stats{display:flex;flex-wrap:wrap;gap:10px 24px;margin:10px 0 0}
+.stat{font:800 30px/1 Montserrat,sans-serif;color:var(--red)}
+.stat small{display:block;font:700 13px/1.3 Lato,sans-serif;color:var(--soft);margin-top:4px}
+
+.drop{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;border:3px dashed var(--green);border-radius:16px;padding:22px 14px;background:#f3faf3;cursor:pointer}
+.drop:hover{background:#e9f6ea}
+.drop strong{font:900 19px/1.2 Lato,sans-serif;color:var(--dgreen)}
+.drop span{color:var(--soft);font-size:14px}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:12px}
+@media(max-width:560px){.row2{grid-template-columns:minmax(0,1fr)}}
+.picked{display:flex;gap:6px;overflow-x:auto;margin:12px 0 0;padding-bottom:4px}
+.picked img{width:64px;height:64px;object-fit:cover;border-radius:10px;flex:none}
+.bar{height:12px;border-radius:99px;background:#f0e2d8;overflow:hidden;margin-top:14px}
+.bar i{display:block;height:100%;width:0;background:repeating-linear-gradient(135deg,var(--red) 0 10px,#e8475b 10px 20px);transition:width .3s}
+
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;margin:0 -2px;scrollbar-width:none}
+.chip{flex:none;min-height:44px;padding:8px 16px;border-radius:999px;border:2px solid var(--line);background:#fff;font-weight:700;font-size:15px}
+.chip[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.chip em{font-style:normal;opacity:.75;font-weight:400;margin-left:4px}
+.dayhead{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin:22px 0 10px}
+.dayhead h3{font:800 22px/1 Montserrat,sans-serif;color:var(--green);margin:0}
+.dayhead span{font:400 22px/1.1 Satisfy,cursive;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+@media(max-width:480px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}}
+.tile{position:relative;aspect-ratio:1;border:0;padding:0;border-radius:12px;overflow:hidden;background:#eadbd0}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.tile:hover img{transform:scale(1.04)}
+.empty{text-align:center;color:var(--soft);padding:26px 10px}
+.empty .script{color:var(--red)}
+
+.showcta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.showcta p{margin:0;color:var(--soft)}
+
+.lb{position:fixed;inset:0;z-index:50;background:rgba(20,10,8,.94);display:flex;flex-direction:column;color:#fff}
+.lb .top{display:flex;justify-content:space-between;align-items:center;padding:calc(10px + env(safe-area-inset-top)) 12px 8px}
+.lb .pic{flex:1;display:flex;align-items:center;justify-content:center;padding:0 8px;min-height:0}
+.lb .pic img{max-height:100%;max-width:100%;object-fit:contain;border-radius:6px}
+.lb .cap{padding:10px 16px calc(14px + env(safe-area-inset-bottom));text-align:center}
+.lb .cap p{margin:0}
+.lb .cap .who{color:#f6d7a6;font-size:14px;margin-top:4px}
+.iconbtn{width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:22px;display:inline-flex;align-items:center;justify-content:center}
+.lb .nav{position:absolute;top:50%;transform:translateY(-50%)}
+.lb .prev{left:8px}.lb .next{right:8px}
+.lb .acts{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+.lb .acts a,.lb .acts button{min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:none;color:#fff;font-size:14px;text-decoration:none;display:inline-flex;align-items:center}
+.confirm{background:#fff;color:var(--ink);border-radius:14px;padding:14px;margin:10px auto 0;max-width:340px}
+.confirm p{margin:0 0 10px}
+
+.ss{position:fixed;inset:0;z-index:60;background:#120a08;color:#fff;overflow:hidden}
+.ss .layer{position:absolute;inset:0;opacity:0;transition:opacity 1s ease}
+.ss .layer.on{opacity:1}
+.ss .bg{position:absolute;inset:-30px;background-size:cover;background-position:center;filter:blur(26px) brightness(.45)}
+.ss .fg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:24px 16px 96px}
+.ss .fg img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px;box-shadow:0 14px 40px rgba(0,0,0,.5)}
+.ss .layer.on .fg img{animation:kb 6s ease-out forwards}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.05)}}
+.ss .card{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;
+ background:var(--bg);color:var(--ink);background-image:linear-gradient(#efe3da 1px,transparent 1px),linear-gradient(90deg,#efe3da 1px,transparent 1px);background-size:44px 44px}
+.ss .card h2{font:700 clamp(52px,13vw,120px)/1 "Dancing Script",cursive;color:#fff;-webkit-text-stroke:3px var(--red);paint-order:stroke fill;text-shadow:5px 5px 0 var(--pink);margin:6px 0}
+.ss .card .k{font:800 clamp(20px,5vw,34px)/1.1 Montserrat,sans-serif;color:var(--green);margin:0}
+.ss .card .d{font:400 clamp(26px,6vw,44px)/1.2 Satisfy,cursive;margin:10px 0 0}
+.ss .card .t{font:800 clamp(12px,3vw,18px)/1.2 Montserrat,sans-serif;color:var(--gold);letter-spacing:.3em;margin:12px 0 0}
+.ss .caption{position:absolute;left:0;right:0;bottom:0;padding:16px 18px calc(70px + env(safe-area-inset-bottom));text-align:center;background:linear-gradient(transparent,rgba(0,0,0,.7));font-size:18px}
+.ss .caption small{display:block;color:#f6d7a6;font-size:14px;margin-top:2px}
+.ss .ctrl{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:center;gap:10px;padding:10px 10px calc(12px + env(safe-area-inset-bottom));z-index:5}
+.ss .close{position:absolute;top:calc(10px + env(safe-area-inset-top));right:10px;z-index:5}
+.ss .prog{position:absolute;top:0;left:0;height:4px;background:var(--gold);z-index:5;transition:width .4s linear}
+.ss .ctrl .iconbtn{background:rgba(0,0,0,.45)}
+
+footer{text-align:center;color:var(--soft);font-size:14px;padding:0 16px 40px}
+footer .script{font-size:24px;color:var(--red);margin:0}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--dgreen);color:#fff;padding:12px 18px;border-radius:999px;font-weight:700;z-index:70;max-width:92vw;text-align:center}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <svg class="deco l" width="120" height="150" viewBox="0 0 120 150" aria-hidden="true">
+    <line x1="30" y1="0" x2="30" y2="58" stroke="#e86b7b" stroke-width="2"/>
+    <circle cx="30" cy="80" r="22" fill="#f7c6cc" stroke="#e86b7b" stroke-width="2"/>
+    <path d="M10 80 q5 -6 10 0 t10 0 t10 0 t10 0" fill="none" stroke="#d7263d" stroke-width="2"/>
+    <rect x="24" y="54" width="12" height="6" rx="2" fill="#f2b21b"/>
+    <line x1="82" y1="0" x2="82" y2="30" stroke="#e86b7b" stroke-width="2"/>
+    <path d="M82 28 l5 11 12 1 -9 8 3 12 -11 -6 -11 6 3 -12 -9 -8 12 -1z" fill="#f2b21b" stroke="#c98a00" stroke-width="1.5"/>
+    <g transform="translate(64 78)"><path d="M10 70 V18 a12 12 0 0 1 24 0" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M10 70 V18 a12 12 0 0 1 24 0" fill="none" stroke="#d7263d" stroke-width="9" stroke-linecap="round" stroke-dasharray="7 7"/></g>
+  </svg>
+  <svg class="deco r" width="120" height="150" viewBox="0 0 120 150" aria-hidden="true">
+    <line x1="30" y1="0" x2="30" y2="40" stroke="#e86b7b" stroke-width="2"/>
+    <path d="M30 38 l-16 30 h9 l-12 22 h38 l-12 -22 h9z" fill="#f7a7b2" stroke="#d7263d" stroke-width="2"/>
+    <rect x="26" y="90" width="8" height="10" fill="#8a4b2a"/>
+    <line x1="88" y1="0" x2="88" y2="54" stroke="#e86b7b" stroke-width="2"/>
+    <circle cx="88" cy="74" r="20" fill="#f7c6cc" stroke="#e86b7b" stroke-width="2"/>
+    <circle cx="80" cy="70" r="2.5" fill="#d7263d"/><circle cx="90" cy="78" r="2.5" fill="#d7263d"/><circle cx="96" cy="68" r="2.5" fill="#d7263d"/>
+    <path d="M78 52 q10 -10 20 0 q-10 6 -20 0z" fill="#d7263d"/>
+  </svg>
+  <p class="kicker">Walnut Lane’s</p>
+  <h1>December</h1>
+  <p class="tag">CHRISTMAS WEEK PHOTOS</p>
+</header>
+
+<main>
+
+  <!-- Sign in -->
+  <section class="cane join" id="joinView" hidden>
+    <h2 class="script">Welcome, family!</h2>
+    <p class="lead">Sign in once to share your photos from the week and see everyone else’s. On Sunday, Dec 27 they all come together in one slideshow, sent to every email here.</p>
+    <form id="joinForm" novalidate>
+      <label for="jName">Your name</label>
+      <input type="text" id="jName" autocomplete="name" maxlength="60" required>
+      <label for="jEmail">Your email</label>
+      <input type="email" id="jEmail" autocomplete="email" inputmode="email" maxlength="120" required>
+      <label for="jCode">Family code</label>
+      <input type="text" id="jCode" autocomplete="off" autocapitalize="characters" maxlength="40" required>
+      <button class="btn wide" id="joinBtn" type="submit">Join the album</button>
+      <p class="err" id="joinErr" role="alert"></p>
+      <p class="fine">Your email is only used to send you the slideshow at the end of the week.</p>
+    </form>
+  </section>
+
+  <!-- Album -->
+  <div id="albumView" hidden>
+    <section class="cane">
+      <div class="hello">
+        <p>Hi, <b id="meName"></b>! Merry Christmas.</p>
+        <button class="linkbtn" id="signOut" type="button">Not you? Switch</button>
+      </div>
+      <div class="stats">
+        <div class="stat" id="stPhotos">0<small>photos shared</small></div>
+        <div class="stat" id="stPeople">0<small>family signed in</small></div>
+      </div>
+    </section>
+
+    <section class="cane" aria-labelledby="addTitle">
+      <h2 class="script" id="addTitle">Add your photos</h2>
+      <label class="drop" for="files">
+        <svg width="44" height="44" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l2-2h6l2 2h3v12H4z" fill="none" stroke="#155f29" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.6" fill="none" stroke="#155f29" stroke-width="1.8"/></svg>
+        <strong>Choose photos</strong>
+        <span>Pick as many as you like from your camera roll</span>
+      </label>
+      <input type="file" id="files" accept="image/*" multiple hidden>
+      <div class="picked" id="picked"></div>
+      <div class="row2">
+        <div>
+          <label for="day">Which day?</label>
+          <select id="day"></select>
+        </div>
+        <div>
+          <label for="caption">Caption (optional)</label>
+          <input type="text" id="caption" maxlength="140" placeholder="Bake-off winners!">
+        </div>
+      </div>
+      <button class="btn green wide" id="upBtn" type="button" disabled>Share photos</button>
+      <div class="bar" id="bar" hidden><i></i></div>
+      <p class="err" id="upErr" role="alert"></p>
+    </section>
+
+    <section class="cane showcta" id="showBox">
+      <div>
+        <h2 class="script" id="showTitle" style="margin:0">The slideshow</h2>
+        <p id="showText"></p>
+      </div>
+      <button class="btn" id="playBtn" type="button">Play slideshow</button>
+    </section>
+
+    <section aria-labelledby="galTitle">
+      <h2 class="script" id="galTitle" style="margin:26px 0 6px">Everyone’s photos</h2>
+      <div class="chips" id="chips" role="toolbar" aria-label="Filter by day"></div>
+      <div id="gallery"></div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <p class="script">See you next year!</p>
+  <p>Made with love for the Walnut Lane family · Christmas week 2026</p>
+</footer>
+
+<!-- Lightbox -->
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo">
+  <div class="top">
+    <span id="lbCount"></span>
+    <button class="iconbtn" id="lbClose" type="button" aria-label="Close">✕</button>
+  </div>
+  <div class="pic"><img id="lbImg" alt=""></div>
+  <button class="iconbtn nav prev" id="lbPrev" type="button" aria-label="Previous photo">‹</button>
+  <button class="iconbtn nav next" id="lbNext" type="button" aria-label="Next photo">›</button>
+  <div class="cap">
+    <p id="lbCap"></p>
+    <p class="who" id="lbWho"></p>
+    <div class="acts">
+      <a id="lbOpen" href="#" target="_blank" rel="noopener">Open full size</a>
+      <button id="lbDel" type="button" hidden>Remove photo</button>
+    </div>
+    <div class="confirm" id="lbConfirm" hidden>
+      <p>Remove this photo for everyone?</p>
+      <button class="btn" id="lbYes" type="button">Remove</button>
+      <button class="btn ghost" id="lbNo" type="button">Keep it</button>
+    </div>
+  </div>
+</div>
+
+<!-- Slideshow -->
+<div class="ss" id="ss" hidden role="dialog" aria-modal="true" aria-label="Slideshow">
+  <div class="prog" id="ssProg"></div>
+  <div class="layer" id="ssA"></div>
+  <div class="layer" id="ssB"></div>
+  <button class="iconbtn close" id="ssClose" type="button" aria-label="Close slideshow">✕</button>
+  <div class="ctrl">
+    <button class="iconbtn" id="ssPrev" type="button" aria-label="Previous">‹</button>
+    <button class="iconbtn" id="ssPlay" type="button" aria-label="Pause">❚❚</button>
+    <button class="iconbtn" id="ssNext" type="button" aria-label="Next">›</button>
+    <button class="iconbtn" id="ssFull" type="button" aria-label="Full screen">⛶</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" hidden role="status"></div>
+
+<script>
+{
+// Set API to the walnut-lane edge function URL for the live site. Empty = on-screen preview.
+const API = "https://fvikbznvelmbckcyvepn.supabase.co/functions/v1/walnut-lane";
+const DEMO = !API;
+
+const DAYS = [
+  {d:"2026-12-22", short:"Tue 22", long:"Tuesday, Dec 22", t:"Welcome night"},
+  {d:"2026-12-23", short:"Wed 23", long:"Wednesday, Dec 23", t:"Breakfast, DIY & bowling"},
+  {d:"2026-12-24", short:"Thu 24", long:"Thursday, Dec 24", t:"Christmas Eve & the bake-off"},
+  {d:"2026-12-25", short:"Fri 25", long:"Friday, Dec 25", t:"Merry Christmas!"},
+  {d:"2026-12-26", short:"Sat 26", long:"Saturday, Dec 26", t:"Relax & enjoy"},
+  {d:"2026-12-27", short:"Sun 27", long:"Sunday, Dec 27", t:"Checkout day"}
+];
+const $ = id => document.getElementById(id);
+const store = {
+  get(k){ try{ return localStorage.getItem(k) }catch(e){ return null } },
+  set(k,v){ try{ localStorage.setItem(k,v) }catch(e){} },
+  del(k){ try{ localStorage.removeItem(k) }catch(e){} }
+};
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+let token = store.get("wl_token");
+let myName = store.get("wl_name") || "";
+let photos = [];
+let filter = "all";
+let state = {members:0, slideshowFrom:"2026-12-27"};
+const demo = {members:[], photos:[]};
+
+function todayET(){
+  const p = new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+  return p;
+}
+function toast(msg){ const t=$("toast"); t.textContent=msg; t.hidden=false; clearTimeout(toast.h); toast.h=setTimeout(()=>t.hidden=true,3200); }
+
+// ---------- API ----------
+async function call(body){
+  if (DEMO) return demoCall(body);
+  const r = await fetch(API,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(body)});
+  const j = await r.json().catch(()=>({error:"Couldn't reach the album. Check your connection."}));
+  if (!r.ok) { const e = new Error(j.error||"Something went wrong."); e.status=r.status; throw e; }
+  return j;
+}
+async function sendPhoto(fd){
+  if (DEMO) return demoUpload(fd);
+  const r = await fetch(API,{method:"POST",headers:{"x-walnut-token":token},body:fd});
+  const j = await r.json().catch(()=>({error:"Upload failed. Check your connection."}));
+  if (!r.ok) { const e = new Error(j.error||"Upload failed."); e.status=r.status; throw e; }
+  return j;
+}
+function demoCall(b){
+  if (b.action==="join"){
+    if (!b.name.trim()) throw new Error("Add your name so everyone knows who shared each photo.");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(b.email.trim())) throw new Error("That email doesn't look right.");
+    if (!b.code.trim()) throw new Error("That family code doesn't match. Check with whoever sent you the link.");
+    if (!demo.members.includes(b.email)) demo.members.push(b.email);
+    return {token:"demo", name:b.name.trim()};
+  }
+  if (b.action==="list") return {me:{name:myName}, admin:true, members:Math.max(1,demo.members.length), slideshowFrom:"2026-12-27", photos:demo.photos};
+  if (b.action==="delete"){ demo.photos = demo.photos.filter(p=>p.id!==b.id); return {ok:true}; }
+}
+function demoUpload(fd){
+  const f = fd.get("photo"), t = fd.get("thumb");
+  const id = "d"+Date.now()+Math.random().toString(36).slice(2,6);
+  const full = URL.createObjectURL(f), thumb = t ? URL.createObjectURL(t) : full;
+  demo.photos.push({id, full, thumb, caption:fd.get("caption")||"", day:fd.get("day"), at:new Date().toISOString(), by:myName||"You", mine:true});
+  return new Promise(r=>setTimeout(()=>r({ok:true,id}),250));
+}
+
+// ---------- views ----------
+function show(view){
+  $("joinView").hidden = view!=="join";
+  $("albumView").hidden = view!=="album";
+}
+
+$("joinForm").addEventListener("submit", async e=>{
+  e.preventDefault();
+  $("joinErr").textContent="";
+  const btn=$("joinBtn"); btn.disabled=true; btn.textContent="Joining…";
+  try{
+    const r = await call({action:"join", name:$("jName").value, email:$("jEmail").value, code:$("jCode").value});
+    token=r.token; myName=r.name;
+    store.set("wl_token",token); store.set("wl_name",myName);
+    await enter();
+  }catch(err){ $("joinErr").textContent=err.message; }
+  btn.disabled=false; btn.textContent="Join the album";
+});
+$("signOut").addEventListener("click",()=>{
+  store.del("wl_token"); store.del("wl_name"); token=null;
+  $("jName").value=""; $("jEmail").value=""; $("jCode").value="";
+  show("join");
+});
+
+async function load(){
+  const r = await call({action:"list", token});
+  state = r; myName = r.me.name;
+  // keep existing URLs so pictures don't reload on refresh
+  const old = new Map(photos.map(p=>[p.id,p]));
+  photos = r.photos.map(p=> old.has(p.id) ? Object.assign(old.get(p.id),{caption:p.caption,mine:p.mine}) : p);
+  render();
+}
+async function enter(){
+  try{ await load(); show("album"); if (location.hash==="#slideshow") openShow(); }
+  catch(err){
+    if (err.status===401){ store.del("wl_token"); token=null; show("join"); }
+    else { show("album"); toast(err.message); }
+  }
+}
+
+function render(){
+  $("meName").textContent = myName;
+  $("stPhotos").firstChild.nodeValue = photos.length;
+  $("stPeople").firstChild.nodeValue = state.members;
+  // slideshow box
+  const open = todayET() >= (state.slideshowFrom||"2026-12-27");
+  $("showText").textContent = open
+    ? `All ${photos.length} photos from the week, day by day.`
+    : `On Sunday, Dec 27 every photo here becomes one slideshow for the whole family. Take a peek anytime.`;
+  $("playBtn").textContent = open ? "Play slideshow" : "Preview slideshow";
+  $("playBtn").disabled = !photos.length;
+  // chips
+  const counts = {}; photos.forEach(p=>counts[p.day||"none"]=(counts[p.day||"none"]||0)+1);
+  const chips = [{d:"all",short:"All",n:photos.length}, ...DAYS.map(x=>({d:x.d,short:x.short,n:counts[x.d]||0}))];
+  $("chips").innerHTML = chips.map(c=>`<button class="chip" type="button" data-d="${c.d}" aria-pressed="${filter===c.d}">${c.short}<em>${c.n}</em></button>`).join("");
+  // gallery
+  const groups = [...DAYS, {d:null,long:"More photos",t:""}]
+    .filter(g=> filter==="all" || g.d===filter)
+    .map(g=>({g, list:photos.filter(p=> g.d ? p.day===g.d : !DAYS.some(x=>x.d===p.day))}))
+    .filter(x=>x.list.length);
+  if (!groups.length){
+    $("gallery").innerHTML = `<div class="empty"><p class="script">${photos.length ? "No photos for this day yet" : "Be the first to share!"}</p><p>${photos.length ? "Pick another day, or add some from yours." : "Photos from the whole family will show up here."}</p></div>`;
+    return;
+  }
+  $("gallery").innerHTML = groups.map(({g,list})=>`
+    <div class="dayhead"><h3>${esc(g.long)}</h3><span>${esc(g.t)}</span></div>
+    <div class="grid">${list.map(p=>`<button class="tile" type="button" data-id="${esc(p.id)}" aria-label="${esc(p.caption||"Photo")} by ${esc(p.by)}"><img loading="lazy" src="${esc(p.thumb)}" alt=""></button>`).join("")}</div>`).join("");
+}
+$("chips").addEventListener("click",e=>{ const b=e.target.closest(".chip"); if(!b) return; filter=b.dataset.d; render(); });
+
+// ---------- upload ----------
+$("day").innerHTML = DAYS.map(x=>`<option value="${x.d}">${x.long} · ${x.t}</option>`).join("");
+{ const t=todayET(); $("day").value = t < DAYS[0].d ? DAYS[0].d : t > DAYS[5].d ? DAYS[5].d : t; }
+let picked = [];
+$("files").addEventListener("change",()=>{
+  picked = [...$("files").files].filter(f=>f.type.startsWith("image/") || /\.(heic|heif)$/i.test(f.name));
+  $("picked").innerHTML = "";
+  picked.slice(0,30).forEach(f=>{ const i=new Image(); i.alt=""; i.src=URL.createObjectURL(f); $("picked").appendChild(i); });
+  $("upBtn").disabled = !picked.length;
+  $("upBtn").textContent = picked.length ? `Share ${picked.length} photo${picked.length>1?"s":""}` : "Share photos";
+  $("upErr").textContent="";
+});
+function loadImg(file){ return new Promise((res,rej)=>{ const i=new Image(); i.onload=()=>res(i); i.onerror=rej; i.src=URL.createObjectURL(file); }); }
+async function shrink(src, max, q){
+  const w = src.naturalWidth||src.width, h = src.naturalHeight||src.height;
+  const s = Math.min(1, max/Math.max(w,h));
+  const c = document.createElement("canvas"); c.width=Math.round(w*s); c.height=Math.round(h*s);
+  c.getContext("2d").drawImage(src,0,0,c.width,c.height);
+  return new Promise(r=>c.toBlob(r,"image/jpeg",q));
+}
+async function prep(file){
+  try{
+    let src; try{ src = await createImageBitmap(file); }catch(e){ src = await loadImg(file); }
+    const full = await shrink(src,2000,.84), thumb = await shrink(src,520,.74);
+    if (full && thumb) return {full:new File([full],"photo.jpg",{type:"image/jpeg"}), thumb:new File([thumb],"thumb.jpg",{type:"image/jpeg"})};
+  }catch(e){}
+  return {full:file, thumb:null};
+}
+$("upBtn").addEventListener("click", async ()=>{
+  if (!picked.length) return;
+  const btn=$("upBtn"), bar=$("bar"), fill=bar.firstElementChild;
+  btn.disabled=true; bar.hidden=false; fill.style.width="0"; $("upErr").textContent="";
+  let ok=0, fail=0;
+  for (let i=0;i<picked.length;i++){
+    btn.textContent = `Sharing ${i+1} of ${picked.length}…`;
+    try{
+      const {full,thumb} = await prep(picked[i]);
+      const fd = new FormData();
+      fd.append("photo", full); if (thumb) fd.append("thumb", thumb);
+      fd.append("day", $("day").value); fd.append("caption", $("caption").value.trim());
+      await sendPhoto(fd); ok++;
+    }catch(err){
+      fail++;
+      if (err.status===401){ store.del("wl_token"); show("join"); return; }
+      $("upErr").textContent = err.message;
+    }
+    fill.style.width = Math.round((i+1)/picked.length*100)+"%";
+  }
+  picked=[]; $("files").value=""; $("picked").innerHTML=""; $("caption").value="";
+  btn.textContent="Share photos"; setTimeout(()=>bar.hidden=true,800);
+  if (ok) toast(fail ? `${ok} shared, ${fail} didn't go through` : `${ok} photo${ok>1?"s":""} shared. Thank you!`);
+  try{ await load(); }catch(e){}
+});
+
+// ---------- lightbox ----------
+let lbList=[], lbI=0;
+$("gallery").addEventListener("click",e=>{
+  const t=e.target.closest(".tile"); if(!t) return;
+  lbList = filter==="all" ? orderAll() : photos.filter(p=>p.day===filter);
+  lbI = lbList.findIndex(p=>p.id===t.dataset.id); openLb();
+});
+function orderAll(){ return [...DAYS.map(x=>x.d), null].flatMap(d=>photos.filter(p=> d ? p.day===d : !DAYS.some(x=>x.d===p.day))); }
+function openLb(){ $("lb").hidden=false; document.body.style.overflow="hidden"; drawLb(); $("lbClose").focus(); }
+function closeLb(){ $("lb").hidden=true; document.body.style.overflow=""; }
+function drawLb(){
+  const p=lbList[lbI]; if(!p) return closeLb();
+  $("lbImg").src=p.full||p.thumb; $("lbImg").alt=p.caption||"Family photo";
+  $("lbCap").textContent=p.caption;
+  const d=DAYS.find(x=>x.d===p.day);
+  $("lbWho").textContent=`Shared by ${p.by}${d?" · "+d.long:""}`;
+  $("lbCount").textContent=`${lbI+1} of ${lbList.length}`;
+  $("lbOpen").href=p.full||p.thumb;
+  $("lbDel").hidden=!p.mine; $("lbConfirm").hidden=true;
+}
+const lbStep=n=>{ lbI=(lbI+n+lbList.length)%lbList.length; drawLb(); };
+$("lbClose").onclick=closeLb; $("lbPrev").onclick=()=>lbStep(-1); $("lbNext").onclick=()=>lbStep(1);
+$("lbDel").onclick=()=>{ $("lbConfirm").hidden=false; };
+$("lbNo").onclick=()=>{ $("lbConfirm").hidden=true; };
+$("lbYes").onclick=async()=>{
+  const p=lbList[lbI];
+  try{ await call({action:"delete", token, id:p.id}); photos=photos.filter(x=>x.id!==p.id); lbList.splice(lbI,1); render(); toast("Photo removed");
+    if(!lbList.length) closeLb(); else { lbI=lbI%lbList.length; drawLb(); } }
+  catch(err){ toast(err.message); }
+};
+let sx=null;
+$("lb").addEventListener("touchstart",e=>{sx=e.touches[0].clientX},{passive:true});
+$("lb").addEventListener("touchend",e=>{ if(sx==null) return; const dx=e.changedTouches[0].clientX-sx; if(Math.abs(dx)>50) lbStep(dx<0?1:-1); sx=null; });
+
+// ---------- slideshow ----------
+let slides=[], si=0, playing=true, timer=null, front="ssA";
+function buildSlides(){
+  const s=[{type:"title"}];
+  DAYS.forEach(d=>{ const l=photos.filter(p=>p.day===d.d); if(l.length){ s.push({type:"day",d}); l.forEach(p=>s.push({type:"photo",p})); } });
+  const rest=photos.filter(p=>!DAYS.some(x=>x.d===p.day)); rest.forEach(p=>s.push({type:"photo",p}));
+  s.push({type:"end"});
+  return s;
+}
+function slideHTML(x){
+  if (x.type==="title") return `<div class="card"><p class="k">Walnut Lane’s</p><h2>December</h2><p class="t">CHRISTMAS WEEK 2026</p><p class="d">${photos.length} photos from the family</p></div>`;
+  if (x.type==="day") return `<div class="card"><p class="k">${esc(x.d.long)}</p><p class="d">${esc(x.d.t)}</p></div>`;
+  if (x.type==="end") return `<div class="card"><p class="d">We hope you enjoyed your stay and family fun.</p><h2>See you</h2><p class="k">next year!</p></div>`;
+  const p=x.p, u=esc(p.full||p.thumb);
+  return `<div class="bg" style="background-image:url('${u}')"></div><div class="fg"><img src="${u}" alt="${esc(p.caption||"Family photo")}"></div><div class="caption">${esc(p.caption)}<small>Shared by ${esc(p.by)}</small></div>`;
+}
+function preload(i){ const x=slides[i]; if(x&&x.type==="photo"){ const im=new Image(); im.src=x.p.full||x.p.thumb; } }
+function goSlide(i){
+  si=Math.max(0,Math.min(slides.length-1,i));
+  const back = front==="ssA"?"ssB":"ssA";
+  $(back).innerHTML=slideHTML(slides[si]);
+  $(back).classList.add("on"); $(front).classList.remove("on"); front=back;
+  $("ssProg").style.width = (si/(slides.length-1)*100)+"%";
+  preload(si+1);
+  clearTimeout(timer);
+  if (playing && si<slides.length-1) timer=setTimeout(()=>goSlide(si+1), slides[si].type==="photo"?4800:3200);
+  if (si===slides.length-1){ playing=false; setPlay(); }
+}
+function setPlay(){ $("ssPlay").textContent = playing ? "❚❚" : "▶"; $("ssPlay").setAttribute("aria-label", playing?"Pause":"Play"); }
+function openShow(){
+  if (!photos.length){ toast("Add a few photos first"); return; }
+  slides=buildSlides(); playing=true; setPlay();
+  $("ss").hidden=false; document.body.style.overflow="hidden";
+  $("ssA").classList.remove("on"); $("ssB").classList.remove("on");
+  goSlide(0); $("ssPlay").focus();
+}
+function closeShow(){ clearTimeout(timer); $("ss").hidden=true; document.body.style.overflow=""; if(location.hash==="#slideshow") history.replaceState(null,"",location.pathname+location.search); try{ if(document.fullscreenElement) document.exitFullscreen(); }catch(e){} }
+$("playBtn").onclick=openShow;
+$("ssClose").onclick=closeShow;
+$("ssPrev").onclick=()=>goSlide(si-1);
+$("ssNext").onclick=()=>goSlide(si+1);
+$("ssPlay").onclick=()=>{ playing=!playing; setPlay(); if(playing){ if(si>=slides.length-1) goSlide(0); else goSlide(si+1); } else clearTimeout(timer); };
+$("ssFull").onclick=()=>{ try{ const el=$("ss"); (el.requestFullscreen||el.webkitRequestFullscreen).call(el).catch?.(()=>{}); }catch(e){} };
+let tx=null;
+$("ss").addEventListener("touchstart",e=>{tx=e.touches[0].clientX},{passive:true});
+$("ss").addEventListener("touchend",e=>{ if(tx==null) return; const dx=e.changedTouches[0].clientX-tx; if(Math.abs(dx)>50) goSlide(si+(dx<0?1:-1)); tx=null; });
+
+document.addEventListener("keydown",e=>{
+  if (!$("ss").hidden){ if(e.key==="ArrowRight") goSlide(si+1); else if(e.key==="ArrowLeft") goSlide(si-1); else if(e.key==="Escape") closeShow(); else if(e.key===" "){ e.preventDefault(); $("ssPlay").click(); } return; }
+  if (!$("lb").hidden){ if(e.key==="ArrowRight") lbStep(1); else if(e.key==="ArrowLeft") lbStep(-1); else if(e.key==="Escape") closeLb(); }
+});
+addEventListener("hashchange",()=>{ if(location.hash==="#slideshow" && !$("albumView").hidden) openShow(); });
+
+// refresh every minute so new family photos appear
+setInterval(()=>{ if(token && !$("albumView").hidden && $("ss").hidden && !document.hidden) load().catch(()=>{}); }, 60000);
+
+// ---------- start ----------
+if (DEMO){ token=null; }
+if (token) enter(); else show("join");
+}
+</script>
+</body>
+</html>
