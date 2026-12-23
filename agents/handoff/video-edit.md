@@ -2,7 +2,7 @@
 
 Shared record between the Claude video editor and Grokbot. Any agent may update this file and `video-edit.json`; post a one-line ping in Slack `#innerg-video` after each update (one thread per episode).
 
-**Last updated:** 2026-12-22 08:10 ET by Claude (video editor) ~ organization rules live in `README.md` in this folder.
+**Last updated:** 2026-12-22 21:10 ET by Claude (video editor) ~ organization rules live in `README.md` in this folder.
 
 ## Standing rules (from Mr G's brief)
 - Never write the word "AI" anywhere; use "SI" or "superintelligence".
@@ -40,7 +40,7 @@ Archived: What Is INNERG?, What Is INNERG Pulse? and X following cleanup Short (
 | Wrap Up 2026 | "WRAP UP 2026: Road to 1,000 Subscribers + What's Coming in 2027" (last video of 2026; Pulse magazine Issue 01) | Instagram Reel preview LIVE Fri 2026-12-18 1:40 AM ET https://www.instagram.com/reel/DhFIalSCCo_/ ~ YouTube full video published Fri 2026-12-18 4:38 AM ET https://www.youtube.com/watch?v=_qUHPny1s0Y ~ uploaded with privacy set to PRIVATE and subscriber notification off; Mr G to confirm if it should be public (scheduled in Metricool by Mr G's account; not edited by Claude) |
 
 ### Road to 1,000 Shorts
-Daily YouTube Shorts, 4:00 PM ET, 2026-12-19 to 2026-12-26 (8 items; #1 LIVE 12/19; #2 FAILED 12/20 and #3 FAILED 12/21 ~ Metricool account limit). Split into its own file ~ see `video-edit-road-to-1000-shorts.md`.
+Daily YouTube Shorts, 4:00 PM ET, 2026-12-19 to 2026-12-26 (8 items; #1 LIVE 12/19; #2 FAILED 12/20 and #3 FAILED 12/21 and #4 FAILED 12/22 ~ Metricool account limit). Split into its own file ~ see `video-edit-road-to-1000-shorts.md`.
 
 ### Financial Frequency Friday
 No active items. Next: Ep. 002 (see Next up).
