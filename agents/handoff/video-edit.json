@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T21:10:00-05:00",
+  "updated": "2026-12-23T21:10:00-05:00",
   "updated_by": "claude-video-editor",
   "rules": [
     "no 'AI' word; use 'SI' or 'superintelligence'",
@@ -78,11 +78,8 @@
       {
         "video": "The value of a man",
         "topic": "The value of a man, beyond money.",
-        "status": "live",
-        "published_at": "2026-12-09T12:12:00-05:00",
-        "instagram": "https://www.instagram.com/reel/DgvFxxIoEH_/",
-        "tiktok": "https://www.tiktok.com/@innergintel/video/7717353821302754573",
-        "note": "scheduled in Metricool by Mr G's account; not edited by Claude"
+        "status": "archived",
+        "archive": "archive/2026-12.md"
       },
       {
         "video": "One Central Brain",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T21:10:00-05:00",
+  "updated": "2026-12-23T21:10:00-05:00",
   "updated_by": "claude-video-editor",
   "series": "Road to 1,000 Shorts",
   "note": "scheduled in Metricool by Mr G's account on 2026-12-19; not edited by Claude",
@@ -45,7 +45,9 @@
       "title": "Ending the Year With a Bang #shorts",
       "network": "youtube_short",
       "scheduled_at": "2026-12-23T16:00:00-05:00",
-      "status": "scheduled"
+      "status": "failed",
+      "error": "You have reached your Metricool account limit.",
+      "needs": "Mr G decision"
     },
     {
       "n": 6,
