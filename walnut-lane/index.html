@@ -554,8 +554,9 @@ let slides=[], si=0, playing=true, timer=null, front="ssA";
 function buildSlides(){
   const s=[{type:"cover"}];
   let n=0;
-  DAYS.forEach((d,i)=>{ const l=photos.filter(p=>p.day===d.d); if(l.length){ s.push({type:"day",d,i}); l.forEach(p=>s.push({type:"photo",p,m:n++%5})); } });
-  photos.filter(p=>!DAYS.some(x=>x.d===p.day)).forEach(p=>s.push({type:"photo",p,m:n++%5}));
+  const shuffle=a=>{ for(let k=a.length-1;k>0;k--){ const j=Math.floor(Math.random()*(k+1)); [a[k],a[j]]=[a[j],a[k]]; } return a; };
+  DAYS.forEach((d,i)=>{ const l=shuffle(photos.filter(p=>p.day===d.d)); if(l.length){ s.push({type:"day",d,i}); l.forEach(p=>s.push({type:"photo",p,m:n++%5})); } });
+  shuffle(photos.filter(p=>!DAYS.some(x=>x.d===p.day))).forEach(p=>s.push({type:"photo",p,m:n++%5}));
   s.push({type:"end"});
   return s;
 }
