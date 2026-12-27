@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Satisfy&family=Lato:wght@400;700;900&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Satisfy&family=Lato:wght@400;700;900&family=Montserrat:wght@700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--bg:#f8f1ea;--card:#fffaf5;--ink:#2b1d1a;--soft:#6e5a54;--red:#d7263d;--pink:#f4a3ae;--green:#1f8a3b;--dgreen:#155f29;--gold:#f2b21b;--line:#ead9cf}
 *{box-sizing:border-box;min-width:0}
@@ -104,26 +104,71 @@ input:focus,select:focus,textarea:focus{border-color:var(--green);outline:none}
 .confirm{background:#fff;color:var(--ink);border-radius:14px;padding:14px;margin:10px auto 0;max-width:340px}
 .confirm p{margin:0 0 10px}
 
-.ss{position:fixed;inset:0;z-index:60;background:#120a08;color:#fff;overflow:hidden}
-.ss .layer{position:absolute;inset:0;opacity:0;transition:opacity 1s ease}
-.ss .layer.on{opacity:1}
-.ss .bg{position:absolute;inset:-30px;background-size:cover;background-position:center;filter:blur(26px) brightness(.45)}
-.ss .fg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:24px 16px 96px}
-.ss .fg img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px;box-shadow:0 14px 40px rgba(0,0,0,.5)}
-.ss .layer.on .fg img{animation:kb 6s ease-out forwards}
-@keyframes kb{from{transform:scale(1)}to{transform:scale(1.05)}}
-.ss .card{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;
- background:var(--bg);color:var(--ink);background-image:linear-gradient(#efe3da 1px,transparent 1px),linear-gradient(90deg,#efe3da 1px,transparent 1px);background-size:44px 44px}
-.ss .card h2{font:700 clamp(52px,13vw,120px)/1 "Dancing Script",cursive;color:#fff;-webkit-text-stroke:3px var(--red);paint-order:stroke fill;text-shadow:5px 5px 0 var(--pink);margin:6px 0}
-.ss .card .k{font:800 clamp(20px,5vw,34px)/1.1 Montserrat,sans-serif;color:var(--green);margin:0}
-.ss .card .d{font:400 clamp(26px,6vw,44px)/1.2 Satisfy,cursive;margin:10px 0 0}
-.ss .card .t{font:800 clamp(12px,3vw,18px)/1.2 Montserrat,sans-serif;color:var(--gold);letter-spacing:.3em;margin:12px 0 0}
-.ss .caption{position:absolute;left:0;right:0;bottom:0;padding:16px 18px calc(70px + env(safe-area-inset-bottom));text-align:center;background:linear-gradient(transparent,rgba(0,0,0,.7));font-size:18px}
-.ss .caption small{display:block;color:#f6d7a6;font-size:14px;margin-top:2px}
-.ss .ctrl{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:center;gap:10px;padding:10px 10px calc(12px + env(safe-area-inset-bottom));z-index:5}
-.ss .close{position:absolute;top:calc(10px + env(safe-area-inset-top));right:10px;z-index:5}
-.ss .prog{position:absolute;top:0;left:0;height:4px;background:var(--gold);z-index:5;transition:width .4s linear}
-.ss .ctrl .iconbtn,.ss .close{background:rgba(0,0,0,.5)}
+.ss{position:fixed;inset:0;z-index:60;background:#0d2a21;color:#fff;overflow:hidden;--sg:#0f3a2e;--cream:#f6efdf;--wine:#8b1a2b;--gold2:#e2c27a}
+.ss .layer{position:absolute;inset:0;opacity:0;transition:opacity 1.1s ease}
+.ss .layer.on{opacity:1;z-index:1}
+.ss .bg{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(28px) brightness(.4) saturate(1.2)}
+.ss .fg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:40px 16px 120px}
+.ss .fg img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px;box-shadow:0 18px 50px rgba(0,0,0,.55)}
+/* photo moves, picked per slide */
+.ss .layer.on.m0 .fg img{animation:zin 6s ease-out forwards}
+.ss .layer.on.m1 .fg img{animation:zout 6s ease-out forwards}
+.ss .layer.on.m2 .fg img{animation:panr 6s ease-in-out forwards}
+.ss .layer.on.m4 .fg img{animation:reveal 1.3s cubic-bezier(.2,.8,.2,1) both,zin 6s 1.3s ease-out forwards}
+@keyframes zin{from{transform:scale(1)}to{transform:scale(1.08)}}
+@keyframes zout{from{transform:scale(1.1)}to{transform:scale(1)}}
+@keyframes panr{from{transform:scale(1.08) translateX(-2.5%)}to{transform:scale(1.08) translateX(2.5%)}}
+@keyframes reveal{from{clip-path:circle(0% at 50% 50%)}to{clip-path:circle(75% at 50% 50%)}}
+/* polaroid */
+.ss .pol{background:var(--cream);padding:12px 12px 54px;border-radius:4px;box-shadow:0 22px 60px rgba(0,0,0,.6);max-width:min(92vw,720px);max-height:100%;display:flex;flex-direction:column;position:relative}
+.ss .pol img{border-radius:2px;box-shadow:none;max-height:calc(100vh - 240px);min-height:0}
+.ss .pol .pc{position:absolute;left:12px;right:12px;bottom:10px;text-align:center;color:#3a2a1c;font:400 clamp(20px,4.6vw,28px)/1.1 Satisfy,cursive;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ss .pol .pin{position:absolute;top:-14px;left:50%;width:30px;height:30px;margin-left:-15px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ff7a85,#b3132a 60%,#6b0b18);box-shadow:0 3px 6px rgba(0,0,0,.4)}
+.ss .layer.on.m3 .pol{animation:drop 1.1s cubic-bezier(.25,1.4,.5,1) both}
+.ss .layer.on.m3 .pol.tl{--r:-3deg}.ss .layer.on.m3 .pol.tr{--r:2.5deg}
+.ss .layer.on.m3 .pol{transform:rotate(var(--r,-2deg))}
+@keyframes drop{from{transform:translateY(-110vh) rotate(-14deg)}to{transform:translateY(0) rotate(var(--r,-2deg))}}
+/* cover */
+.ss .cover .fg{padding:46px 12px 110px}
+.ss .layer.on.cover .fg img{animation:coverin 2.2s cubic-bezier(.2,.8,.2,1) both,zin 9s 2.2s ease-out forwards;border:3px solid var(--gold2)}
+@keyframes coverin{from{opacity:0;transform:scale(.86) translateY(30px)}to{opacity:1;transform:none}}
+/* cards in the cover's colours */
+.ss .card{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px 20px 110px;
+ background:radial-gradient(ellipse at 50% 40%,#16503f 0%,var(--sg) 55%,#0a241c 100%);color:var(--cream)}
+.ss .card .frame{position:absolute;inset:max(14px,2.5vw);border:2px solid var(--gold2);border-radius:6px;pointer-events:none;opacity:.7}
+.ss .card .frame::after{content:"";position:absolute;inset:6px;border:1px solid var(--gold2);border-radius:4px;opacity:.6}
+.ss .card .ey{font:800 clamp(13px,3.2vw,18px)/1.2 Montserrat,sans-serif;color:var(--gold2);letter-spacing:.32em;margin:0}
+.ss .card h2{font:italic 700 clamp(40px,10vw,92px)/1.05 "Playfair Display",Georgia,serif;color:var(--cream);margin:14px 0 8px;text-shadow:0 4px 18px rgba(0,0,0,.35)}
+.ss .card .sub{font:400 clamp(22px,5.4vw,38px)/1.2 Satisfy,cursive;color:#f2d9a0;margin:6px 0 0}
+.ss .card .ribbon{margin-top:22px;background:var(--wine);color:var(--cream);font:700 clamp(15px,3.6vw,22px)/1.2 "Playfair Display",Georgia,serif;padding:12px 26px;border-radius:4px;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.ss .layer.on .card .ey{animation:rise .8s .15s both}
+.ss .layer.on .card h2{animation:pop 1s .35s cubic-bezier(.3,1.5,.5,1) both}
+.ss .layer.on .card .sub{animation:rise .9s .8s both}
+.ss .layer.on .card .ribbon{animation:rise .9s 1.2s both}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+/* ornaments on day cards */
+.ss .orn{position:absolute;top:0;width:60px;transform-origin:50% 0}
+.ss .orn line{stroke:var(--gold2);stroke-width:1.5}
+.ss .layer.on .orn{animation:swing 3.2s ease-in-out infinite alternate}
+.ss .orn.o2{animation-delay:-1.1s!important}.ss .orn.o3{animation-delay:-2s!important}
+@keyframes swing{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+/* string lights */
+.ss .lights{position:absolute;left:0;right:0;top:-6px;height:44px;z-index:3;pointer-events:none}
+.ss .lights i{position:absolute;top:14px;width:11px;height:17px;border-radius:50% 50% 50% 50%/40% 40% 60% 60%;animation:tw 1.6s ease-in-out infinite alternate}
+.ss .lights i::before{content:"";position:absolute;top:-5px;left:3px;width:5px;height:6px;background:#3b3b2a;border-radius:1px}
+@keyframes tw{from{opacity:.35;filter:none}to{opacity:1;filter:drop-shadow(0 0 8px currentColor)}}
+.ss .lights svg{position:absolute;inset:0;width:100%;height:100%}
+.ss canvas.snow{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.ss .caption{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:22px 18px calc(76px + env(safe-area-inset-bottom));text-align:center;background:linear-gradient(transparent,rgba(5,20,15,.82));font-size:19px}
+.ss .caption::before{content:"✦ ";color:var(--gold2)}
+.ss .caption small{display:block;color:#f2d9a0;font-size:14px;margin-top:3px}
+.ss .layer.on .caption{animation:rise .8s .6s both}
+.ss .ctrl{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:center;gap:10px;padding:10px 10px calc(14px + env(safe-area-inset-bottom));z-index:5}
+.ss .close{position:absolute;top:calc(14px + env(safe-area-inset-top));right:12px;z-index:5}
+.ss .prog{position:absolute;bottom:0;left:0;height:4px;background:linear-gradient(90deg,var(--wine),var(--gold2));z-index:6;transition:width .4s linear}
+.ss .ctrl .iconbtn,.ss .close{background:rgba(5,20,15,.6);border:1px solid rgba(226,194,122,.5)}
+@media (prefers-reduced-motion:reduce){.ss canvas.snow{display:none}}
 
 footer{text-align:center;color:var(--soft);font-size:14px;padding:0 16px 40px}
 footer .script{font-size:24px;color:var(--red);margin:0}
@@ -262,6 +307,8 @@ footer .script{font-size:24px;color:var(--red);margin:0}
   <div class="prog" id="ssProg"></div>
   <div class="layer" id="ssA"></div>
   <div class="layer" id="ssB"></div>
+  <canvas class="snow" id="ssSnow" aria-hidden="true"></canvas>
+  <div class="lights" id="ssLights" aria-hidden="true"></div>
   <button class="iconbtn close" id="ssClose" type="button" aria-label="Close slideshow">✕</button>
   <div class="ctrl">
     <button class="iconbtn" id="ssPrev" type="button" aria-label="Previous">‹</button>
@@ -278,6 +325,8 @@ footer .script{font-size:24px;color:var(--red);margin:0}
 // Set API to the walnut-lane edge function URL for the live site. Empty = on-screen preview.
 const API = "https://fvikbznvelmbckcyvepn.supabase.co/functions/v1/walnut-lane";
 const DEMO = !API;
+const COVER = "cover.jpg"; // Tiona's thank-you card, first slide
+const SAMPLES = [];
 
 const DAYS = [
   {d:"2026-12-22", short:"Tue 22", long:"Tuesday, Dec 22", t:"Welcome night"},
@@ -392,7 +441,7 @@ function render(){
     ? `All ${photos.length} photos from the week, day by day.`
     : `On Sunday, Dec 27 every photo here becomes one slideshow for the whole family. Take a peek anytime.`;
   $("playBtn").textContent = open ? "Play slideshow" : "Preview slideshow";
-  $("playBtn").disabled = !photos.length;
+  
   // chips
   const counts = {}; photos.forEach(p=>counts[p.day||"none"]=(counts[p.day||"none"]||0)+1);
   const chips = [{d:"all",short:"All",n:photos.length}, ...DAYS.map(x=>({d:x.d,short:x.short,n:counts[x.d]||0}))];
@@ -503,46 +552,86 @@ $("lb").addEventListener("touchend",e=>{ if(sx==null) return; const dx=e.changed
 // ---------- slideshow ----------
 let slides=[], si=0, playing=true, timer=null, front="ssA";
 function buildSlides(){
-  const s=[{type:"title"}];
-  DAYS.forEach(d=>{ const l=photos.filter(p=>p.day===d.d); if(l.length){ s.push({type:"day",d}); l.forEach(p=>s.push({type:"photo",p})); } });
-  const rest=photos.filter(p=>!DAYS.some(x=>x.d===p.day)); rest.forEach(p=>s.push({type:"photo",p}));
+  const s=[{type:"cover"}];
+  let n=0;
+  DAYS.forEach((d,i)=>{ const l=photos.filter(p=>p.day===d.d); if(l.length){ s.push({type:"day",d,i}); l.forEach(p=>s.push({type:"photo",p,m:n++%5})); } });
+  photos.filter(p=>!DAYS.some(x=>x.d===p.day)).forEach(p=>s.push({type:"photo",p,m:n++%5}));
   s.push({type:"end"});
   return s;
 }
+const ORN = c => `<svg viewBox="0 0 60 150" aria-hidden="true"><line x1="30" y1="0" x2="30" y2="96"/><rect x="24" y="94" width="12" height="8" rx="2" fill="#e2c27a"/><circle cx="30" cy="122" r="22" fill="${c}"/><path d="M10 120 q5 -6 10 0 t10 0 t10 0 t10 0" fill="none" stroke="#f6efdf" stroke-width="2" opacity=".8"/><circle cx="22" cy="113" r="4" fill="#fff" opacity=".45"/></svg>`;
 function slideHTML(x){
-  if (x.type==="title") return `<div class="card"><p class="k">Walnut Lane’s</p><h2>December</h2><p class="t">CHRISTMAS WEEK 2026</p><p class="d">${photos.length} photo${photos.length===1?"":"s"} from the family</p></div>`;
-  if (x.type==="day") return `<div class="card"><p class="k">${esc(x.d.long)}</p><p class="d">${esc(x.d.t)}</p></div>`;
-  if (x.type==="end") return `<div class="card"><p class="d">We hope you enjoyed your stay and family fun.</p><h2>See you</h2><p class="k">next year!</p></div>`;
-  const p=x.p, u=esc(p.full||p.thumb);
-  return `<div class="bg" style="background-image:url('${u}')"></div><div class="fg"><img src="${u}" alt="${esc(p.caption||"Family photo")}"></div><div class="caption">${esc(p.caption)}<small>Shared by ${esc(p.by)}</small></div>`;
+  if (x.type==="cover") return `<div class="bg" style="background-image:url('${COVER}')"></div><div class="fg"><img src="${COVER}" alt="Walnut Lane Christmas, thank you, family! With love, Tiona"></div>`;
+  if (x.type==="day") return `<div class="card"><div class="frame"></div>
+    <div class="orn" style="left:8%">${ORN("#b3132a")}</div><div class="orn o2" style="right:9%;top:-30px">${ORN("#e2c27a")}</div><div class="orn o3" style="left:72%;top:-60px">${ORN("#2f7d5b")}</div>
+    <p class="ey">DAY ${x.i+1} · ${esc(x.d.long.toUpperCase())}</p><h2>${esc(x.d.t)}</h2><p class="sub">Walnut Lane Christmas</p></div>`;
+  if (x.type==="end") return `<div class="card"><div class="frame"></div><p class="ey">2ND ANNUAL · 2026</p><h2>See you next year!</h2><p class="sub">We hope you enjoyed your stay and family fun.</p><div class="ribbon">Walnut Lane Christmas 2027</div></div>`;
+  const p=x.p, u=esc(p.full||p.thumb), alt=esc(p.caption||"Family photo");
+  if (x.m===3) return `<div class="bg" style="background-image:url('${u}')"></div><div class="fg"><div class="pol ${si%2?"tr":"tl"}"><span class="pin"></span><img src="${u}" alt="${alt}"><div class="pc">${esc(p.caption||"Shared by "+p.by)}</div></div></div>${p.caption?`<div class="caption" style="background:none"><small>Shared by ${esc(p.by)}</small></div>`:""}`;
+  return `<div class="bg" style="background-image:url('${u}')"></div><div class="fg"><img src="${u}" alt="${alt}"></div><div class="caption">${p.caption?esc(p.caption):""}<small>Shared by ${esc(p.by)}</small></div>`;
 }
 function preload(i){ const x=slides[i]; if(x&&x.type==="photo"){ const im=new Image(); im.src=x.p.full||x.p.thumb; } }
 function goSlide(i){
   si=Math.max(0,Math.min(slides.length-1,i));
-  const back = front==="ssA"?"ssB":"ssA";
-  $(back).innerHTML=slideHTML(slides[si]);
+  const back = front==="ssA"?"ssB":"ssA", x=slides[si];
+  $(back).className = "layer" + (x.type==="photo" ? " m"+x.m : x.type==="cover" ? " cover" : "");
+  $(back).innerHTML=slideHTML(x);
+  void $(back).offsetWidth;
   $(back).classList.add("on"); $(front).classList.remove("on"); front=back;
   $("ssProg").style.width = (si/(slides.length-1)*100)+"%";
-  preload(si+1);
+  snow.burst = x.type==="end" ? 1 : 0;
+  preload(si+1); preload(si+2);
   clearTimeout(timer);
-  if (playing && si<slides.length-1) timer=setTimeout(()=>goSlide(si+1), slides[si].type==="photo"?4800:3200);
+  const hold = x.type==="cover" ? 8000 : x.type==="photo" ? 5200 : 3800;
+  if (playing && si<slides.length-1) timer=setTimeout(()=>goSlide(si+1), hold);
   if (si===slides.length-1){ playing=false; setPlay(); }
 }
+// string lights along the top
+function drawLights(){
+  const box=$("ssLights"), w=box.clientWidth||innerWidth, n=Math.max(8,Math.round(w/46)), cols=["#ff4d5e","#ffd24a","#4fd18b","#6ec6ff","#ff9a3c"];
+  let path="M0 10", bulbs="";
+  for(let k=0;k<n;k++){ const x=(k+.5)*w/n; path+=` Q${x-w/n/2+ w/n/4} 30 ${x} 22`; const c=cols[k%cols.length];
+    bulbs+=`<i style="left:${x-5}px;top:${20}px;background:${c};color:${c};animation-delay:${(k%5)*.31}s"></i>`; }
+  box.innerHTML=`<svg aria-hidden="true"><path d="${path}" fill="none" stroke="#2a3b2a" stroke-width="2"/></svg>`+bulbs;
+}
+// falling snow
+const snow={on:false,flakes:[],burst:0,raf:0};
+function startSnow(){
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const c=$("ssSnow"), g=c.getContext && c.getContext("2d"); if(!g) return; snow.on=true;
+  const size=()=>{ c.width=c.clientWidth*devicePixelRatio; c.height=c.clientHeight*devicePixelRatio; };
+  size(); addEventListener("resize",size);
+  const mk=top=>({x:Math.random()*c.width,y:top?Math.random()*c.height:-10,r:(Math.random()*2.6+1)*devicePixelRatio,v:(Math.random()*.7+.35)*devicePixelRatio,d:Math.random()*6.28,s:Math.random()<.12});
+  snow.flakes=Array.from({length:90},()=>mk(true));
+  const tick=()=>{ if(!snow.on) return;
+    g.clearRect(0,0,c.width,c.height);
+    const want = snow.burst ? 220 : 90;
+    while(snow.flakes.length<want) snow.flakes.push(mk(false));
+    for(const f of snow.flakes){ f.y+=f.v; f.d+=.012; f.x+=Math.sin(f.d)*.5*devicePixelRatio;
+      if(f.y>c.height+10){ Object.assign(f,mk(false)); }
+      g.beginPath(); g.fillStyle = f.s ? "rgba(242,217,160,.95)" : "rgba(255,255,255,.85)";
+      g.arc(f.x,f.y,f.s?f.r*.8:f.r,0,6.283); g.fill(); }
+    if(snow.flakes.length>want) snow.flakes.length=want;
+    snow.raf=requestAnimationFrame(tick); };
+  cancelAnimationFrame(snow.raf); tick();
+}
+function stopSnow(){ snow.on=false; cancelAnimationFrame(snow.raf); }
 function setPlay(){ $("ssPlay").textContent = playing ? "❚❚" : "▶"; $("ssPlay").setAttribute("aria-label", playing?"Pause":"Play"); }
 function openShow(){
-  if (!photos.length){ toast("Add a few photos first"); return; }
   slides=buildSlides(); playing=true; setPlay();
   $("ss").hidden=false; document.body.style.overflow="hidden";
-  $("ssA").classList.remove("on"); $("ssB").classList.remove("on");
+  $("ssA").className="layer"; $("ssB").className="layer";
+  drawLights(); startSnow();
   goSlide(0); $("ssPlay").focus();
 }
-function closeShow(){ clearTimeout(timer); $("ss").hidden=true; document.body.style.overflow=""; if(location.hash==="#slideshow") history.replaceState(null,"",location.pathname+location.search); try{ if(document.fullscreenElement) document.exitFullscreen(); }catch(e){} }
+function closeShow(){ clearTimeout(timer); stopSnow(); $("ss").hidden=true; document.body.style.overflow=""; if(location.hash==="#slideshow") history.replaceState(null,"",location.pathname+location.search); try{ if(document.fullscreenElement) document.exitFullscreen(); }catch(e){} }
 $("playBtn").onclick=openShow;
 $("ssClose").onclick=closeShow;
 $("ssPrev").onclick=()=>goSlide(si-1);
 $("ssNext").onclick=()=>goSlide(si+1);
 $("ssPlay").onclick=()=>{ playing=!playing; setPlay(); if(playing){ if(si>=slides.length-1) goSlide(0); else goSlide(si+1); } else clearTimeout(timer); };
 $("ssFull").onclick=()=>{ try{ const el=$("ss"); (el.requestFullscreen||el.webkitRequestFullscreen).call(el).catch?.(()=>{}); }catch(e){} };
+addEventListener("resize",()=>{ if(!$("ss").hidden) drawLights(); });
 let tx=null;
 $("ss").addEventListener("touchstart",e=>{tx=e.touches[0].clientX},{passive:true});
 $("ss").addEventListener("touchend",e=>{ if(tx==null) return; const dx=e.changedTouches[0].clientX-tx; if(Math.abs(dx)>50) goSlide(si+(dx<0?1:-1)); tx=null; });
